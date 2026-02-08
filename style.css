@@ -1,0 +1,106 @@
+body{
+    background-color: #f5f5f7;
+    font-family: "VT323";
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    margin:0
+}
+.header{
+    text-align: center;
+}
+
+#container{
+    display: flex;
+    flex-direction: column;
+    margin-left:auto;
+    margin-right:auto;
+    align-items: center;
+    width: 350px;
+    height: 450px;
+    border: 2px black solid;
+    background-color: #63bda4;
+    padding-bottom: 20px;
+    border-radius: 10px;
+    padding: 0;
+    box-shadow: 0 12px 25px rgba(0,0,0,0.18);
+}
+
+#container2{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    padding: 0;
+}
+
+#display{
+    margin-top: 30px;
+    margin-bottom: 10px;
+    background-color: #f5f5f7;
+    box-sizing: border-box;
+    border-radius: 10px;
+    width: 300px;
+    height: 100px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+    padding: 20px;
+    font-size: 30px;
+    box-shadow:
+        inset 0 3px 5px rgba(0,0,0,0.2),
+        inset 0 -1px 2px rgba(255,255,255,0.6);
+}
+
+.row{
+    display: flex;
+    gap: 10px;
+}
+
+button{
+    border: none;
+    width: 60px;
+    height: 50px;
+    background-color: #d9ffea;
+    border-radius: 15px;
+    box-shadow: 0 4px 0 rgba(0, 0, 0, 0.25);
+    font-family: "VT323";
+    font-size: 24px;
+
+}
+
+button:hover{
+    background-color: #c2f5dc;
+}
+
+button:active{
+    background-color: #a9ebcd;
+    transform: translateY(2px);
+    box-shadow: 0 2px 0 rgba(0, 0, 0, 0.25);
+}
+
+#plus,#equal,#minus,#multiply,#divide{
+    background-color: #5b5bff;
+}
+
+#plus:hover,#equal:hover,#minus:hover,#multiply:hover,#divide:hover{
+    background-color: #4a4ae6;
+}
+#plus:active,#equal:active,#minus:active,#multiply:active,#divide:active{
+    background-color: #3939cc;
+}
+
+#AC{
+    background-color: #e5e5ea;
+}
+
+#AC:hover{
+background-color: #d1d1d6;
+}
+
+#AC:active{
+    background-color: #c7c7cc;
+}
