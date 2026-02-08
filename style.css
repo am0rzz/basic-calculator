@@ -83,14 +83,14 @@ button:active{
 }
 
 #plus,#equal,#minus,#multiply,#divide{
-    background-color: #5b5bff;
+    background-color: rgb(245, 245, 247);
 }
 
 #plus:hover,#equal:hover,#minus:hover,#multiply:hover,#divide:hover{
-    background-color: #4a4ae6;
+    background-color: rgb(225, 225, 230);
 }
 #plus:active,#equal:active,#minus:active,#multiply:active,#divide:active{
-    background-color: #3939cc;
+    background-color: rgb(200, 200, 205);
 }
 
 #AC{
